@@ -1,0 +1,26 @@
+{
+    "85467922341": {
+        "name": "Niranjan Sagar",
+        "password": "a#202JkbhjO9",
+        "balance": 600.0
+    },
+    "9579638450": {
+        "name": "Niranjan Sagar",
+        "password": "Niranjan@123",
+        "balance": 4000.0
+    },
+    "9579638451": {
+        "name": "Om birla",
+        "password": "Om@123",
+        "balance": 1670.0
+    },
+    "9860651841": {
+        "name": "Gayatri Patil",
+        "password": "Gayatri@123",
+        "balance": 4190.0,
+        "transactions": [
+            "Withdrew 1530.0",
+            "Deposited 520.0"
+        ]
+    }
+}
